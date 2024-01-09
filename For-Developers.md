@@ -12,9 +12,9 @@ To compile the C code make sure to have installed:
 From the root directory of the `cleedpy` project:
 
 ```bash
-cd ./cleedpy/cleed       # root directory of the C project
-cmake -S . -B build_dir  # configure the project
-cmake --build build_dir  # build the project
+cd ./cleedpy/cleed    # root directory of the C project
+cmake -S . -B build   # configure the project in the `build` directory
+cmake --build build   # build the project
 ```
 
 However, if the if the OpenBLAS library is installed in a non-standard path, you might need to set the `CMAKE_PREFIX_PATH` variable.

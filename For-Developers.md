@@ -13,3 +13,5 @@ For instance, when using Brew on macOS to install the library:
 ```bash
 cmake -S . -B build -DCMAKE_PREFIX_PATH="/opt/homebrew/opt/openblas"
 ```
+
+If you compiled the [OpenBLAS](https://github.com/OpenMathLib/OpenBLAS) from scratch and installed it using `sudo make install`, most probably you can find it under `/opt/OpenBLAS/`.

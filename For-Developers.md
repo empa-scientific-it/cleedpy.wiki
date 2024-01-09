@@ -1,13 +1,23 @@
-# Compiling the source code.
+# Compiling the source code
 
-To compile the C part of the code make sure to have `cmake` installed.
-Usually, it is enough to run the following:
+## Prerequisites
+
+To compile the C code make sure to have installed:
+
+- a C compiler suite (e.g. `gcc`, `clang`)
+- CMake v3.5 (at least)
+- OpenBLAS library, including headers. On a Linux machine, this requires installing the corresponding `*-dev` (e.g., `libopenblas-dev`) package with your preferred package manager
+
+## Compilation
+From the root directory of the `cleedpy` project:
 
 ```bash
-cmake -S . -B build
+cd ./cleedpy/cleed       # root directory of the C project
+cmake -S . -B build_dir  # configure the project
+cmake --build build_dir  # build the project
 ```
 
-However, if the if the OpenBLAS library is installed in a non-standard path, one needs to set the `CMAKE_PREFIX_PATH` variable.
+However, if the if the OpenBLAS library is installed in a non-standard path, you might need to set the `CMAKE_PREFIX_PATH` variable.
 For instance, when using Brew on macOS to install the library:
 
 ```bash
